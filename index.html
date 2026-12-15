@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KraftLand and Beyond Ltd. — The Beauty of Rwandan Culture, Beyond Boundaries</title>
+  <meta
+    name="description"
+    content="KraftLand and Beyond Ltd. is a Rwandan cultural brand celebrating Rwandan and African heritage through cultural artifacts, Made in Rwanda clothing, sculptures, souvenirs, corporate gifts, events, weddings, and décor solutions."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Untouched Scroll Video Frame Canvas -->
+  <canvas id="scroll-canvas"></canvas>
+  <div class="canvas-scrim" aria-hidden="true"></div>
+
+  <!-- Global Fixed Header (Preserving Existing Hero Header Identity + Search & Bag) -->
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand-link" data-nav-target="Home">
+        KRAFTLAND AND BEYOND LTD.
+      </a>
+
+      <nav aria-label="Primary navigation" class="pill-nav">
+        <button type="button" class="pill-nav-btn is-active" data-nav-target="Home">Home</button>
+        <button type="button" class="pill-nav-btn" data-nav-target="Shop">Shop</button>
+        <button type="button" class="pill-nav-btn" data-nav-target="Our Stories">Our Stories</button>
+        <button type="button" class="pill-nav-btn" data-nav-target="Events">Events</button>
+        <button type="button" class="pill-nav-btn" data-nav-target="Services">Services</button>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="open-search-btn" class="header-icon-btn" aria-label="Search website">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+
+        <button type="button" id="open-cart-btn" class="header-icon-btn" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span id="cart-badge" class="cart-badge" hidden>0</span>
+        </button>
+
+        <button type="button" id="open-menu-btn" class="menu-trigger-btn">
+          Open menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- ====================================================================
+         SECTION 1: HOME (Existing Hero Preserved Untouched + Sections A–G)
+         ==================================================================== -->
+    <div id="home-scroll-stage" class="home-scroll-stage" data-nav-section="Home">
+      <!-- PRESERVED EXISTING HERO SECTION — DO NOT MODIFY -->
+      <section id="home" class="hero-section container">
+        <div class="hero-main">
+          <h1 class="hero-title">
+            The beauty of Rwandan culture, beyond boundaries
+          </h1>
+          <p class="hero-subtitle">
+            Authentic cultural products, distinctive gifts, and creative experiences inspired by Rwanda
+          </p>
+          <button type="button" class="hero-cta-btn js-hero-shop">
+            <span class="hero-cta-label">SHOP NOW</span>
+            <span aria-hidden="true" class="hero-cta-icon">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div aria-label="Collection and impact highlights" class="highlights-row">
+          <article class="highlight-card">
+            <div class="card-icon-box">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+                <path d="M13.2 2.5L5.5 13.2H11.6L10.8 21.5L18.5 10.8H12.4L13.2 2.5Z" fill="#0066FF" />
+              </svg>
+            </div>
+            <p class="card-kicker">Our Collection</p>
+            <h2 class="card-title">Culture in Every Piece.</h2>
+            <p class="card-desc">
+              Discover cultural artifacts, clothing, souvenirs, sculptures, and distinctive Rwandan-inspired décor. Every piece carries a story worth sharing.
+            </p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="card-icon-box">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="4.5" fill="#0066FF" />
+                <path
+                  d="M12 2.5V5.2M12 18.8V21.5M2.5 12H5.2M18.8 12H21.5M5.28 5.28L7.19 7.19M16.81 16.81L18.72 18.72M18.72 5.28L16.81 7.19M7.19 16.81L5.28 18.72"
+                  stroke="#0066FF"
+                  stroke-width="2.1"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <p class="card-kicker">Our Impact</p>
+            <h2 class="card-title">Supporting Local Artisans.</h2>
+            <p class="card-desc">
+              We celebrate local craftsmanship and help bring Rwandan creativity to a wider audience. Every purchase contributes to supporting local artisans.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Scenic Flight Transition Window -->
+      <div class="scenic-window container" aria-hidden="true">
+        <div class="scenic-caption">
+          <span class="scenic-dot"></span>
+          <span>Scroll to journey toward Rwanda</span>
+        </div>
+      </div>
+
+      <!-- A. Brand Introduction -->
+      <section class="editorial-band band-transparent container">
+        <div class="editorial-card-shell reveal">
+          <div class="split-grid">
+            <div>
+              <span class="eyebrow">Brand Introduction</span>
+              <h2 class="display-heading">More Than Objects. Stories, Culture and Identity.</h2>
+              <p class="lead-copy">
+                At KraftLand and Beyond, we believe that culture is something to be experienced, shared, and celebrated. Through authentic cultural products, meaningful gifts, and creative experiences, we bring the richness of Rwanda closer to the world.
+              </p>
+              <blockquote class="philosophy-quote">
+                “Every piece tells a story. Every purchase supports a culture. Every connection takes Rwanda beyond boundaries.”
+              </blockquote>
+            </div>
+            <div class="editorial-photo-frame">
+              <img
+                src="assets/collection-artifacts.jpg"
+                alt="Traditional Rwandan woven Agaseke cultural pieces arranged in warm gallery lighting"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- B. Explore the KraftLand Experience -->
+      <section class="editorial-band band-transparent container">
+        <div class="editorial-card-shell reveal">
+          <span class="eyebrow">Explore the KraftLand Experience</span>
+          <h2 class="display-heading">Four Pathways Into Rwandan Heritage.</h2>
+          <div id="home-explore-grid" class="explore-grid"></div>
+        </div>
+      </section>
+
+      <!-- C. Featured Collections -->
+      <section class="editorial-band band-transparent container">
+        <div class="editorial-card-shell reveal">
+          <div class="section-top-row">
+            <div>
+              <span class="eyebrow">Featured Collections</span>
+              <h2 class="display-heading">A Collection of Culture and Elegance.</h2>
+              <p class="lead-copy">
+                Cultural Artifacts, Clothing and Accessories, Sculptures and Art, Souvenirs and Gifts, and Home Décor—curated to preserve craft authenticity.
+              </p>
+            </div>
+            <a href="#shop" class="btn-ivory-outline js-scroll-link">Browse Full Shop</a>
+          </div>
+          <div id="home-featured-products" class="products-grid"></div>
+        </div>
+      </section>
+
+      <!-- D. Featured Artisan Story -->
+      <section class="editorial-band band-transparent container">
+        <div class="editorial-card-shell reveal">
+          <span class="eyebrow">Behind Every Piece, There Is a Story</span>
+          <h2 class="display-heading" style="margin-bottom: 28px;">Behind Every Piece, There Is a Story.</h2>
+
+          <div class="artisan-feature-card">
+            <div class="editorial-photo-frame">
+              <img
+                src="assets/artisan-craft.jpg"
+                alt="Artisan hands weaving natural Rwandan sisal fibers in golden light"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <span class="eyebrow">Sample Editorial Feature</span>
+              <h3 class="display-heading" style="font-size: clamp(24px, 3vw, 36px);">
+                The Art of Keeping Heritage Alive.
+              </h3>
+              <p class="lead-copy" style="font-size: 15px;">
+                Across Rwanda, traditional craftsmanship continues to tell stories of identity, creativity, and belonging. Behind every handmade object are skills, traditions, and people whose work deserves to be celebrated.
+              </p>
+              <div class="cta-group" style="margin-top: 24px;">
+                <button type="button" class="btn-gold js-read-story" data-story-id="story-01">
+                  Read the Story
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Campaign and Events Preview -->
+      <section class="editorial-band band-transparent container">
+        <div class="editorial-card-shell reveal">
+          <div class="section-top-row">
+            <div>
+              <span class="eyebrow">Campaigns and Activities</span>
+              <h2 class="display-heading">Culture Is Meant to Be Celebrated.</h2>
+              <p class="lead-copy">
+                Explore seasonal campaign templates, upcoming exhibitions, and cultural showcases from KraftLand and Beyond Ltd.
+              </p>
+            </div>
+            <a href="#events" class="btn-ivory-outline js-scroll-link">All Events</a>
+          </div>
+          <div id="home-events-preview" class="products-grid"></div>
+        </div>
+      </section>
+
+      <!-- F. Local Artisan Impact -->
+      <section class="editorial-band band-transparent container">
+        <div class="impact-banner reveal">
+          <span class="eyebrow">Local Artisan Impact</span>
+          <h2 class="display-heading">Every Purchase Makes a Difference.</h2>
+          <p class="lead-copy">
+            At KraftLand, supporting local artisans is part of who we are. Every purchase contributes to a journey that values craftsmanship, celebrates creativity, and helps bring Rwandan cultural heritage to a wider audience.
+          </p>
+        </div>
+      </section>
+
+      <!-- G. Final Homepage CTA (Frames the Revealed Rwanda Island Above) -->
+      <section class="island-reveal-stage container">
+        <div class="home-final-cta reveal">
+          <div>
+            <span class="eyebrow">Beyond Boundaries</span>
+            <h2 class="display-heading" style="font-size: clamp(26px, 3.2vw, 40px);">
+              Discover Rwanda. Take Home a Story.
+            </h2>
+            <p class="lead-copy" style="margin-top: 10px;">
+              Find something meaningful, explore our stories, or let us create something special for you.
+            </p>
+          </div>
+          <div class="cta-group">
+            <a href="#shop" class="btn-gold js-scroll-link">Explore the Collection</a>
+            <a href="#services" class="btn-ivory-outline js-scroll-link">Contact Our Team</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 2: SHOP (Warm Ivory Gallery + Functional Cart & Product Pages)
+         ==================================================================== -->
+    <section id="shop" data-nav-section="Shop" class="editorial-band band-ivory">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">KraftLand Shop</span>
+          <h2 class="display-heading">Bring a Piece of Rwanda Into Your World.</h2>
+          <p class="lead-copy">
+            Discover a carefully selected collection of cultural objects, artistic creations, meaningful gifts, and decorative pieces inspired by Rwanda and African heritage.
+          </p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div id="shop-category-filters" class="filter-pills" role="tablist" aria-label="Product categories"></div>
+          <div class="search-input-wrap">
+            <svg class="search-input-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              id="shop-search-input"
+              type="search"
+              class="search-input"
+              placeholder="Search artifacts, gifts, décor..."
+              aria-label="Search shop products"
+            />
+          </div>
+        </div>
+
+        <div id="shop-products-grid" class="products-grid"></div>
+        <div id="shop-empty-state" class="empty-state" hidden>
+          No pieces match that filter or search keyword yet. Try clearing your filter to view the full collection.
+        </div>
+
+        <div class="cms-note-bar">
+          <span>
+            <strong>Inventory &amp; Pricing Integration Ready:</strong> Sample collection cards display <em>“Price on request”</em> without invented prices. Populate <code>window.KRAFTLAND_CMS.products</code> with confirmed RWF/USD prices and KraftLand product photography when ready.
+          </span>
+          <button type="button" id="shop-open-bag-btn" class="btn-dark-pill">
+            View Shopping Bag
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: OUR STORIES (Deep Black Cultural Magazine)
+         ==================================================================== -->
+    <section id="stories" data-nav-section="Our Stories" class="editorial-band band-black">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Our Stories · Cultural Journal</span>
+          <h2 class="display-heading">Every Craft Has a Story. Every Story Deserves to Be Told.</h2>
+          <p class="lead-copy">
+            Discover the people, traditions, communities, and creative journeys behind Rwandan craftsmanship. Through their stories, we celebrate the heritage that connects generations and brings culture to life.
+          </p>
+        </div>
+
+        <div id="story-categories-grid" class="story-cats-grid"></div>
+        <div id="stories-grid" class="stories-editorial-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: EVENTS & CAMPAIGNS (Warm Ivory + Editable Campaign Template)
+         ==================================================================== -->
+    <section id="events" data-nav-section="Events" class="editorial-band band-ivory">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Events &amp; Campaigns</span>
+          <h2 class="display-heading">Where Culture Comes Alive.</h2>
+          <p class="lead-copy">
+            From cultural exhibitions and artisan showcases to seasonal campaigns and special celebrations, discover the experiences and activities bringing the spirit of Rwanda to the world.
+          </p>
+        </div>
+
+        <!-- Featured Campaign ("Christmas, Wrapped in Rwanda." — Editable Template) -->
+        <div id="featured-campaign-box" class="campaign-spotlight"></div>
+
+        <!-- Event Categories Filter -->
+        <div style="margin-top: 44px;" class="section-top-row">
+          <div>
+            <span class="eyebrow">Upcoming Events &amp; Showcase Calendar</span>
+            <h3 class="display-heading" style="font-size: clamp(24px, 3vw, 34px);">
+              Exhibitions, Showcases &amp; Cultural Gatherings
+            </h3>
+          </div>
+          <button type="button" id="toggle-event-cms-btn" class="btn-dark-pill">
+            Publish Event Template
+          </button>
+        </div>
+
+        <!-- Event Management CMS Publisher -->
+        <form id="event-cms-form" class="event-admin-panel" hidden novalidate>
+          <h4 style="font-family:var(--font-heading); font-size:17px; font-weight:600;">Publish New Event to Calendar</h4>
+          <p style="font-size:13px; color:var(--text-ink-muted); margin-top:4px;">
+            Publish new events or update upcoming showcases directly without redesigning the layout.
+          </p>
+          <div class="form-grid-2" style="margin-top:16px;">
+            <div class="field-group">
+              <label for="cms-evt-title" class="field-label">Event Name</label>
+              <input id="cms-evt-title" type="text" class="field-control" placeholder="Kigali Craft & Heritage Pop-Up" />
+            </div>
+            <div class="field-group">
+              <label for="cms-evt-cat" class="field-label">Category</label>
+              <select id="cms-evt-cat" class="field-control">
+                <option value="Cultural Exhibitions">Cultural Exhibitions</option>
+                <option value="Artisan Showcases">Artisan Showcases</option>
+                <option value="Trade Fairs and Expos">Trade Fairs and Expos</option>
+                <option value="Seasonal Campaigns">Seasonal Campaigns</option>
+                <option value="Special Promotions">Special Promotions</option>
+                <option value="Corporate and Cultural Events">Corporate and Cultural Events</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="cms-evt-date" class="field-label">Date &amp; Time</label>
+              <input id="cms-evt-date" type="text" class="field-control" placeholder="e.g. 20 December, 10:00 AM" />
+            </div>
+            <div class="field-group">
+              <label for="cms-evt-venue" class="field-label">Venue</label>
+              <input id="cms-evt-venue" type="text" class="field-control" placeholder="Kigali, Rwanda" />
+            </div>
+          </div>
+          <div class="field-group" style="margin-top:12px;">
+            <label for="cms-evt-desc" class="field-label">Short Description</label>
+            <textarea id="cms-evt-desc" rows="2" class="field-control" placeholder="Brief summary of the cultural showcase or activity..."></textarea>
+          </div>
+          <p id="cms-evt-error" class="form-feedback-error" style="margin-top:10px;" hidden></p>
+          <div style="margin-top:14px; display:flex; justify-content:flex-end;">
+            <button type="submit" class="btn-dark-pill">Publish Event</button>
+          </div>
+        </form>
+
+        <div id="event-category-filters" class="filter-pills" style="margin-top: 24px;"></div>
+
+        <div id="upcoming-events-grid" class="events-grid"></div>
+
+        <!-- Past Events & Highlights -->
+        <div style="margin-top: 56px;">
+          <span class="eyebrow">Past Events &amp; Highlights</span>
+          <h3 class="display-heading" style="font-size: clamp(22px, 2.8vw, 32px);">
+            Archive of Exhibitions &amp; Showcases
+          </h3>
+          <div id="past-events-grid" class="events-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: SERVICES (Deep Black + Charcoal Solutions & Inquiry Form)
+         ==================================================================== -->
+    <section id="services" data-nav-section="Services" class="editorial-band band-black">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Our Services</span>
+          <h2 class="display-heading">Beyond Products. We Create Experiences.</h2>
+          <p class="lead-copy">
+            At KraftLand and Beyond, we work with individuals, businesses, organizations, and event planners to bring cultural creativity, thoughtful gifting, and distinctive experiences to life.
+          </p>
+        </div>
+
+        <div id="services-grid" class="services-grid"></div>
+
+        <!-- Corporate Partnership Feature -->
+        <div class="partnership-card reveal">
+          <div style="max-width: 680px;">
+            <span class="eyebrow">Corporate &amp; Institutional Partnerships</span>
+            <h3 class="display-heading" style="font-size: clamp(24px, 3vw, 36px);">
+              Let's Create Meaningful Partnerships.
+            </h3>
+            <p class="lead-copy" style="font-size: 15px;">
+              We welcome partnerships with companies, institutions, hotels, tourism organizations, event planners, and other organizations interested in integrating Rwandan cultural products and experiences into their activities.
+            </p>
+          </div>
+          <button type="button" class="btn-gold js-select-service" data-service="Corporate Solutions">
+            Discuss a Partnership
+          </button>
+        </div>
+
+        <!-- Service Inquiry Form & Final CTA -->
+        <div id="service-inquiry-section" class="service-form-wrap">
+          <div class="reveal">
+            <span class="eyebrow">Start a Conversation</span>
+            <h3 class="display-heading" style="font-size: clamp(26px, 3.2vw, 38px);">
+              Have Something Special in Mind?
+            </h3>
+            <p class="lead-copy">
+              Tell us what you are planning. Our team would be happy to explore how KraftLand can bring your ideas to life.
+            </p>
+
+            <div style="margin-top: 28px; display: grid; gap: 10px; font-size: 14.5px; color: var(--text-soft-grey);">
+              <div><strong style="color: var(--gold);">Phone / WhatsApp:</strong> +250 788 302 297</div>
+              <div><strong style="color: var(--gold);">Phone / WhatsApp:</strong> +250 791 430 070</div>
+              <div><strong style="color: var(--gold);">Location:</strong> Kigali, Rwanda</div>
+            </div>
+
+            <div class="cta-group" style="margin-top: 24px;">
+              <a
+                href="https://wa.me/250788302297?text=Hello%20KraftLand%20and%20Beyond%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20custom%20service%20or%20partnership."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ivory-outline"
+              >
+                Let's Talk on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <form id="service-inquiry-form" class="dark-form-card" novalidate>
+            <h4 style="font-family:var(--font-heading); font-size:20px; font-weight:500; margin-bottom:18px;">
+              Service Inquiry Form
+            </h4>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="srv-name" class="field-label">Full Name</label>
+                <input id="srv-name" type="text" class="field-control" placeholder="Your full name" />
+              </div>
+              <div class="field-group">
+                <label for="srv-company" class="field-label">Company or Organization</label>
+                <input id="srv-company" type="text" class="field-control" placeholder="Organization name" />
+              </div>
+            </div>
+
+            <div class="form-grid-2" style="margin-top:14px;">
+              <div class="field-group">
+                <label for="srv-email" class="field-label">Email Address</label>
+                <input id="srv-email" type="email" class="field-control" placeholder="name@organization.com" />
+              </div>
+              <div class="field-group">
+                <label for="srv-phone" class="field-label">Phone Number</label>
+                <input id="srv-phone" type="tel" class="field-control" placeholder="+250 ..." />
+              </div>
+            </div>
+
+            <div class="field-group" style="margin-top:14px;">
+              <label for="srv-interest" class="field-label">Service of Interest</label>
+              <select id="srv-interest" class="field-control">
+                <option value="Cultural Services">Cultural Services</option>
+                <option value="Corporate Solutions">Corporate Solutions</option>
+                <option value="Souvenirs">Souvenirs</option>
+                <option value="Weddings">Weddings</option>
+                <option value="Events">Events</option>
+                <option value="Décor">Décor</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="field-group" style="margin-top:14px;">
+              <label for="srv-details" class="field-label">Description of Requirements</label>
+              <textarea
+                id="srv-details"
+                rows="4"
+                class="field-control"
+                placeholder="Share your event timeline, gifting quantities, interior space, or cultural concept..."
+              ></textarea>
+            </div>
+
+            <p id="srv-error" class="form-feedback-error" style="margin-top:12px;" hidden></p>
+            <div id="srv-success" class="form-feedback-success" style="margin-top:12px;" hidden></div>
+
+            <div style="margin-top:18px;">
+              <button type="submit" class="btn-gold" style="width:100%;">Submit Inquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9: NEWSLETTER & INSTAGRAM VISUAL GALLERY
+         ==================================================================== -->
+    <section class="editorial-band band-charcoal">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div>
+            <span class="eyebrow">Newsletter</span>
+            <h2 class="display-heading" style="font-size: clamp(24px, 3vw, 36px);">
+              Stay Connected to Our World.
+            </h2>
+            <p class="lead-copy" style="font-size: 15px;">
+              Be the first to discover new collections, artisan stories, cultural events, and exclusive KraftLand campaigns.
+            </p>
+          </div>
+          <div>
+            <form id="newsletter-form" class="newsletter-form" novalidate>
+              <input
+                id="newsletter-email"
+                type="email"
+                class="field-control"
+                placeholder="Enter your email address"
+                aria-label="Newsletter email address"
+              />
+              <button type="submit" class="btn-gold" style="white-space: nowrap;">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" style="margin-top:10px; font-size:13px;" hidden></p>
+          </div>
+        </div>
+
+        <div style="margin-top: 56px;" class="reveal">
+          <div class="section-top-row">
+            <div>
+              <span class="eyebrow">Instagram &amp; Visual Journal</span>
+              <h3 class="display-heading" style="font-size: clamp(22px, 2.8vw, 32px);">
+                Craft, Culture &amp; Moments in Kigali
+              </h3>
+            </div>
+            <div class="cta-group">
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ivory-outline"
+              >
+                Follow on Instagram
+              </a>
+              <a
+                href="https://wa.me/250788302297"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-gold"
+              >
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+          <div id="instagram-gallery-grid" class="instagram-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       PREMIUM FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-link js-scroll-link" style="font-size: 18px;">
+            KRAFTLAND AND BEYOND LTD.
+          </a>
+          <p style="margin-top: 14px; font-size: 14px; line-height: 1.65; color: var(--text-soft-grey); max-width: 34ch;">
+            Celebrating Rwandan and African heritage through authentic cultural products, local craftsmanship, souvenirs, corporate gifting, weddings, events, and décor solutions.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home" class="js-scroll-link">Home</a></li>
+            <li><a href="#shop" class="js-scroll-link">Shop</a></li>
+            <li><a href="#stories" class="js-scroll-link">Our Stories</a></li>
+            <li><a href="#events" class="js-scroll-link">Events</a></li>
+            <li><a href="#services" class="js-scroll-link">Services</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Shop &amp; Services</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-shop-cat="Cultural Artifacts" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Cultural Artifacts</button></li>
+            <li><button type="button" data-shop-cat="Clothing and Accessories" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Clothing and Accessories</button></li>
+            <li><button type="button" data-shop-cat="Sculptures and Art" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Sculptures and Art</button></li>
+            <li><button type="button" class="js-select-service" data-service="Corporate Solutions">Corporate Solutions</button></li>
+            <li><button type="button" class="js-select-service" data-service="Weddings">Weddings and Celebrations</button></li>
+            <li><button type="button" class="js-select-service" data-service="Décor">Décor Solutions</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/250788302297" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +250 788 302 297</a></li>
+            <li><a href="https://wa.me/250791430070" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +250 791 430 070</a></li>
+            <li><span style="color: var(--text-soft-grey); font-size: 14px;">Location: Kigali, Rwanda</span></li>
+            <li style="margin-top: 6px;">
+              <div style="font-size: 12.5px; color: var(--text-soft-grey);">
+                Email: <span id="footer-email-display" style="color: var(--text-warm-white);">official-email@pending-supply.rw</span>
+                <button type="button" id="footer-email-edit-btn" style="margin-left: 6px; color: var(--gold); text-decoration: underline; font-size: 12px;">Edit</button>
+              </div>
+              <div id="footer-email-editor" style="margin-top: 8px; display: flex; gap: 6px;" hidden>
+                <input id="footer-email-input" type="email" class="field-control" style="padding: 6px 10px; font-size: 12.5px;" aria-label="Edit official email" />
+                <button type="button" id="footer-email-save-btn" class="btn-gold" style="padding: 6px 12px; font-size: 12px;">Save</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© KraftLand and Beyond Ltd. — Kigali, Rwanda.</span>
+        <span>Every piece tells a story. Every purchase supports a culture.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       INTERACTIVE DRAWERS & MODALS
+       ==================================================================== -->
+  <!-- Mobile / Site Navigation Drawer -->
+  <div id="menu-drawer" class="overlay-backdrop drawer-backdrop" aria-hidden="true">
+    <div role="dialog" aria-modal="true" aria-label="Site menu" class="drawer-panel">
+      <div>
+        <div style="display:flex; align-items:center; justify-content:space-between;">
+          <span style="font-family:var(--font-hero); font-size:17px; font-weight:700;">KRAFTLAND AND BEYOND</span>
+          <button type="button" class="icon-close-btn js-close-modal" aria-label="Close menu">✕</button>
+        </div>
+
+        <div class="drawer-links">
+          <button type="button" class="drawer-link-btn is-active" data-nav-target="Home"><span>Home</span><span>→</span></button>
+          <button type="button" class="drawer-link-btn" data-nav-target="Shop"><span>Shop</span><span>→</span></button>
+          <button type="button" class="drawer-link-btn" data-nav-target="Our Stories"><span>Our Stories</span><span>→</span></button>
+          <button type="button" class="drawer-link-btn" data-nav-target="Events"><span>Events</span><span>→</span></button>
+          <button type="button" class="drawer-link-btn" data-nav-target="Services"><span>Services</span><span>→</span></button>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--border-dark); padding-top:20px;">
+        <p style="font-size:13px; color:var(--text-soft-grey);">
+          Kigali, Rwanda · +250 788 302 297 · +250 791 430 070
+        </p>
+        <a href="#shop" class="btn-gold js-scroll-link" style="width:100%; margin-top:14px;">Explore Collection</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag & Order Request Drawer -->
+  <div id="cart-drawer" class="overlay-backdrop drawer-backdrop" aria-hidden="true">
+    <div role="dialog" aria-modal="true" aria-label="Shopping bag" class="drawer-panel">
+      <div>
+        <div style="display:flex; align-items:center; justify-content:space-between;">
+          <h3 style="font-family:var(--font-heading); font-size:20px; font-weight:600;">Shopping Bag</h3>
+          <button type="button" class="icon-close-btn js-close-modal" aria-label="Close shopping bag">✕</button>
+        </div>
+
+        <div id="cart-empty-state" style="margin-top:36px; text-align:center; color:var(--text-soft-grey); font-size:14px;">
+          Your KraftLand shopping bag is currently empty. Explore our collection to add pieces.
+        </div>
+
+        <div id="cart-items-list" class="cart-items-list"></div>
+      </div>
+
+      <div id="cart-checkout-section" style="border-top:1px solid var(--border-dark); padding-top:18px; margin-top:20px;" hidden>
+        <div style="display:flex; justify-content:space-between; font-size:13.5px; color:var(--text-soft-grey);">
+          <span>Selected Pieces:</span>
+          <span id="cart-summary-count">0 items</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:15px; font-weight:600; color:var(--gold); margin-top:6px;">
+          <span>Order Summary:</span>
+          <span id="cart-summary-total">Quote / Price on request</span>
+        </div>
+
+        <form id="cart-checkout-form" style="margin-top:16px; display:grid; gap:10px;" novalidate>
+          <input id="checkout-name" type="text" class="field-control" placeholder="Full Name" />
+          <input id="checkout-email" type="email" class="field-control" placeholder="Email Address" />
+          <input id="checkout-phone" type="tel" class="field-control" placeholder="Phone / WhatsApp Number" />
+          <input id="checkout-address" type="text" class="field-control" placeholder="Delivery City & Country (Kigali / International)" />
+          <p id="checkout-error" class="form-feedback-error" hidden></p>
+          <div id="checkout-success" class="form-feedback-success" hidden></div>
+          <button type="submit" class="btn-gold" style="width:100%;">Submit Order Request</button>
+        </form>
+
+        <a id="cart-wa-order-btn" href="https://wa.me/250788302297" target="_blank" rel="noopener noreferrer" class="btn-ivory-outline" style="width:100%; margin-top:10px;">
+          Order via WhatsApp
+        </a>
+        <p style="margin-top:10px; font-size:11.5px; color:var(--text-soft-grey); line-height:1.45;">
+          Payment Integration Point: Online card / Mobile Money checkout connects here once payment gateway credentials are supplied. No fake payment confirmation is issued.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-detail-modal" class="overlay-backdrop modal-backdrop" aria-hidden="true">
+    <div id="product-detail-content" role="dialog" aria-modal="true" aria-label="Product details" class="modal-card modal-card--wide"></div>
+  </div>
+
+  <!-- Editorial Story Reader Modal -->
+  <div id="story-reader-modal" class="overlay-backdrop modal-backdrop" aria-hidden="true">
+    <div id="story-reader-content" role="dialog" aria-modal="true" aria-label="Editorial story" class="modal-card modal-card--wide"></div>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div id="search-modal" class="overlay-backdrop modal-backdrop" aria-hidden="true">
+    <div role="dialog" aria-modal="true" aria-label="Search KraftLand" class="modal-card">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+        <h3 style="font-family:var(--font-heading); font-size:19px;">Search KraftLand and Beyond</h3>
+        <button type="button" class="icon-close-btn js-close-modal" aria-label="Close search">✕</button>
+      </div>
+      <input
+        id="global-search-input"
+        type="search"
+        class="field-control"
+        style="margin-top:16px;"
+        placeholder="Search products, stories, events, or services..."
+      />
+      <div id="global-search-results" style="margin-top:18px; display:grid; gap:8px;">
+        <p style="color:var(--text-soft-grey); font-size:13.5px;">Type a keyword to search products, stories, events, or services.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event Registration Modal -->
+  <div id="event-register-modal" class="overlay-backdrop modal-backdrop" aria-hidden="true">
+    <div role="dialog" aria-modal="true" aria-label="Register event interest" class="modal-card">
+      <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px;">
+        <h3 id="event-reg-heading" style="font-family:var(--font-heading); font-size:20px;">Register Interest</h3>
+        <button type="button" class="icon-close-btn js-close-modal" aria-label="Close registration modal">✕</button>
+      </div>
+      <form id="event-reg-form" style="margin-top:18px; display:grid; gap:12px;" novalidate>
+        <input id="event-reg-title" type="hidden" />
+        <div class="field-group">
+          <label for="event-reg-name" class="field-label">Full Name</label>
+          <input id="event-reg-name" type="text" class="field-control" placeholder="Your full name" />
+        </div>
+        <div class="field-group">
+          <label for="event-reg-email" class="field-label">Email Address</label>
+          <input id="event-reg-email" type="email" class="field-control" placeholder="you@example.com" />
+        </div>
+        <p id="event-reg-error" class="form-feedback-error" hidden></p>
+        <button type="submit" class="btn-gold">Register Interest</button>
+      </form>
+      <div id="event-reg-success" class="form-feedback-success" style="margin-top:18px;" hidden>
+        Your interest has been recorded on this session. For immediate event coordination, contact our Kigali team on WhatsApp (+250 788 302 297).
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
